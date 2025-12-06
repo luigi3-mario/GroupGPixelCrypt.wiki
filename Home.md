@@ -1,1 +1,3 @@
 An incomplete project that allows a user to embed text or images into other images; as well as extract the hidden images or text from their source images. One can encrypt the message embedded into an image by toggling the radio button, which will make it so their image's quadrants are swapped upon embedding. One can encrypt the message from a text file into the image using a keyword asked for upon clicking the embed button. Extracting this encrypted message does not work.
+
+[AssignmentDescription](https://courses.cs.westga.edu/pluginfile.php/144987/mod_assign/intro/Assignment5.pdf?time=1762552547460)
